@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weblyfe · Preview</title>
+<meta name="description" content="Weblyfe homepage-concept (v6) en brand assets. Interne preview.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Rethink+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#031D16;--forest-2:#052920;--forest-3:#0A2E25;--gold:#E5BE67;--gold-soft:#FFD99A;--bone:#F1FFF7;--bone-muted:#B5C9BD;--line:rgba(241,255,247,0.12);}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Rethink Sans',system-ui,sans-serif;background:var(--forest);color:var(--bone);min-height:100vh;line-height:1.6;
+  background-image:radial-gradient(ellipse 70% 55% at 80% 8%,rgba(229,190,103,0.16),transparent 60%),radial-gradient(ellipse 60% 45% at 5% 100%,rgba(229,190,103,0.08),transparent 55%);}
+.wrap{max-width:960px;margin:0 auto;padding:clamp(2.5rem,7vw,6rem) clamp(1.25rem,5vw,3rem);}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:0.74rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:0.7rem;}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold);}
+h1{font-family:'Montserrat',sans-serif;font-weight:900;font-size:clamp(2.2rem,6vw,3.8rem);letter-spacing:-0.025em;line-height:1.02;margin:1.1rem 0 0.8rem;}
+.lead{color:var(--bone-muted);font-size:clamp(1rem,1.5vw,1.15rem);max-width:620px;}
+.logo{height:40px;width:auto;display:block;margin-bottom:2.2rem;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.2rem;margin-top:2.6rem;}
+.card{display:flex;flex-direction:column;background:linear-gradient(150deg,var(--forest-3),var(--forest-2));border:1px solid var(--line);border-radius:20px;padding:1.8rem 1.7rem;text-decoration:none;color:inherit;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.card:hover{transform:translateY(-4px);border-color:rgba(229,190,103,0.5);box-shadow:0 24px 60px -34px rgba(0,0,0,0.8);}
+.card .tag{font-family:'JetBrains Mono',monospace;font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:0.9rem;}
+.card h2{font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.45rem;letter-spacing:-0.01em;margin-bottom:0.5rem;}
+.card p{color:var(--bone-muted);font-size:0.95rem;margin-bottom:1.4rem;flex:1;}
+.card .go{display:inline-flex;align-items:center;gap:0.5rem;font-weight:600;color:var(--gold-soft);font-size:0.95rem;}
+.card .go svg{transition:transform .2s ease;}
+.card:hover .go svg{transform:translateX(4px);}
+.foot{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:0.72rem;letter-spacing:0.04em;color:var(--bone-muted);}
+.note{margin-top:0.6rem;color:#6B8478;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="logo" src="https://cdn.prod.website-files.com/615bd59fd9d3edeb08fd3ea9/684ee72b3c5ff9c9f25c72e8_Logo%20Gold%20%2B%20Wordmark%20no%20slogan%201.png" alt="Weblyfe">
+    <span class="eyebrow">Interne preview</span>
+    <h1>Weblyfe concept &amp; brand assets</h1>
+    <p class="lead">Twee documenten om door te lopen: het nieuwe homepage-concept (v6) en het bijbehorende merk-systeem met social templates. Klik om te openen.</p>
+
+    <div class="grid">
+      <a class="card" href="weblyfe-v6.html">
+        <span class="tag">Homepage · v6</span>
+        <h2>Het homepage-concept</h2>
+        <p>De volledige norm-first homepage: van de claim "een merk dat geen ander kan namaken" tot de vijf lagen, het werk en de aanpak.</p>
+        <span class="go">Open de site
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </span>
+      </a>
+      <a class="card" href="weblyfe-brand-assets.html">
+        <span class="tag">Brand assets</span>
+        <h2>Het merk-systeem</h2>
+        <p>Kleurpalet, typografie en kant-en-klare social templates (4:5 en 9:16), afgeleid uit het logo en de site.</p>
+        <span class="go">Open de brand assets
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <div class="foot">
+      Weblyfe · story-driven creative agency
+      <div class="note">Concept &amp; rapport door Djahed Atayi · The Thought Leadership Company</div>
+    </div>
+  </div>
+</body>
+</html>
